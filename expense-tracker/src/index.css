@@ -1,0 +1,60 @@
+/* Reset & base styles */
+body {
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f8f9fa;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar tweaks */
+.navbar {
+  margin-bottom: 20px;
+}
+
+/* Container spacing */
+.container {
+  max-width: 900px;
+}
+
+/* Headings */
+h2 {
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* Forms */
+form input {
+  border-radius: 6px;
+}
+
+form button {
+  margin-top: 10px;
+}
+
+/* Lists */
+.list-group-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Dashboard chart */
+#financeChart {
+  max-width: 600px;
+  margin: 30px auto;
+}
+
+/* Toasts */
+.alert {
+  margin-top: 10px;
+}
+
+/* Admin panel */
+.admin-panel {
+  margin-top: 20px;
+}
+
+.admin-panel h4 {
+  margin-top: 30px;
+  font-weight: 500;
+}
